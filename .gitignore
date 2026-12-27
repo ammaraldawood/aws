@@ -4,3 +4,5 @@
 /out/
 *.log
 .codegraph/
+/s3-supercomputer
+.DS_Store
